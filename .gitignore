@@ -1,0 +1,12 @@
+# Variables de entorno locales
+.env
+.env.*
+!.env.example
+
+# Dependencias y salida local
+node_modules/
+.vercel/
+
+# Archivos locales del sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+ "version": "1.0.0",
+ "name": "matias-catuogno",
+ "author": "Matias Ezequiel Catuogno",
+ "description": "Portfolio personal de Matías Catuogno, Software Developer",
+ "license": "ISC",
+ "type": "module",
+ "main": "index.js",
+ "keywords": [
+  "matías catuogno",
+  "software developer",
+  "desarrollador de software",
+  "portfolio",
+  "desarrollo web",
+  "boulogne sur mer",
+  "buenos aires",
+  "paginas web"
+ ],
+ "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1"
+ },
+ "dependencies": {
+  "busboy": "^1.6.0",
+  "nodemailer": "^11.4.1"
+ },
+ "repository": {
+  "url": "https://github.com/matiascatuogno/matias-catuogno.git"
+ }
+}
